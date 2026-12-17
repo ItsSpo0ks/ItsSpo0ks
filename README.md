@@ -41,6 +41,7 @@ Je m'intéresse à la création d'expériences interactives qui mélangent techn
 ## 🚀 Projets
 
 Vous trouverez ici mes projets scolaires, expérimentations personnelles et prototypes de jeux.
+
 [**Site promotionnel de La Voie du Nexus**](https://portfolio-react.github.io/VDN/)
 
 
