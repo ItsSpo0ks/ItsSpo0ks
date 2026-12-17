@@ -41,7 +41,8 @@ Je m'intéresse à la création d'expériences interactives qui mélangent techn
 ## 🚀 Projets
 
 Vous trouverez ici mes projets scolaires, expérimentations personnelles et prototypes de jeux.
-À venir ...
+[**Site promotionnel de La Voie du Nexus**](https://portfolio-react.github.io/VDN/)
+
 
 ## 🌐 Me retrouver
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/skyler-dominik-england-lp)
